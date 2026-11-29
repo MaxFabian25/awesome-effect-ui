@@ -1,0 +1,13 @@
+# 200 = OK; 403/429 = bot-blocking or rate limiting on a live link.
+# accept replaces lychee's defaults, so 200 must be listed explicitly.
+accept = ["200", "403", "429"]
+timeout = 20
+max_concurrency = 4
+max_retries = 5
+retry_wait_time = 10
+
+# GitHub throttles bots on blob pages with 503s. Check the same file on
+# raw.githubusercontent.com instead, which still 404s if the file is gone.
+remap = [
+  "https://github\\.com/([^/]+)/([^/]+)/blob/([^#]+)(#.*)?$ https://raw.githubusercontent.com/$1/$2/$3",
+]
