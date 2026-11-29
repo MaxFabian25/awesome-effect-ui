@@ -1,0 +1,6 @@
+title: Awesome Effect UI
+description: "A curated list of packages, hosts, examples, tools, and guides for Effect UI, the Effect frontend library."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
