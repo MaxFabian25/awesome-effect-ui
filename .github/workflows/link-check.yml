@@ -14,7 +14,7 @@ jobs:
         with:
           # 200 = OK; 403/429 = bot-blocking or rate limiting on a live link.
           # --accept replaces lychee's defaults, so 200 must be listed explicitly.
-          args: --verbose --no-progress --timeout 20 --accept 200,403,429 README.md
+          args: --verbose --no-progress --timeout 20 --max-concurrency 4 --max-retries 5 --retry-wait-time 10 --accept 200,403,429 README.md
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

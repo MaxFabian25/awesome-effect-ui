@@ -14,7 +14,7 @@ Each component is its own Elm Architecture program. A Schema-defined model holds
 - [Community libraries and hosts](#community-libraries-and-hosts) - Renderers, component systems, and integrations.
 - [Community apps and references](#community-apps-and-references) - See how applications put the pieces together.
 - [Guides and testing](#guides-and-testing) - Work through forms, state, SSR, hydration, and test patterns.
-- [Elm and Foldkit background](#elm-and-foldkit-background) - The ideas Effect UI builds on, and where it departs from them.
+- [Background](#background) - The Elm and Foldkit ideas Effect UI builds on, and how it started.
 
 ## Getting started
 
@@ -30,7 +30,7 @@ Each component is its own Elm Architecture program. A Schema-defined model holds
 | Build for mobile              | `@effect/ui-native` and the Native Expo example                          |
 | Build for the terminal        | The OpenTUI guide, then the Snake TUI example                            |
 | Test updates and interactions | The Stories, Scenes, and Plays guide                                     |
-| Understand the design         | The Elm and Foldkit background section                                   |
+| Understand the design         | The Background section                                                   |
 
 To create an app, follow upstream's [Start a new app](https://github.com/Effect-TS/ui#start-a-new-app) steps. For a reproducible setup, pin the Effect v4 version and use the same snapshot commit for each `@effect/ui*` package. Enable TypeScript's `strict` and `exactOptionalPropertyTypes` settings. The [upstream requirements](https://github.com/Effect-TS/ui#requirements) explain why those settings affect inference. Use Effect 4.1.6 or later, since that is the `@effect/ui-kit` peer range. The OpenTUI host needs Node 26.4+ with `--experimental-ffi` or Bun 1.3.14+, and the native host needs React Native 0.88+ on the New Architecture with Hermes.
 
@@ -65,8 +65,11 @@ To create an app, follow upstream's [Start a new app](https://github.com/Effect-
 
 ### Rendering hosts
 
+
 - [Effect AppKit](https://github.com/tanvesh01/effect-appkit) - Runs components in JavaScriptCore and renders them as native macOS AppKit controls, embeddable in AppKit or SwiftUI, with no web view. Published to npm and SwiftPM, and connects to the official DevTools and its MCP server in debug builds.
+- [effect-ui-emacs](https://github.com/joshkoshbgosh/effect-ui-emacs) - Renders Effect UI components into Emacs buffers, mode lines, and child frames over an NDJSON protocol, with an Emacs version of the UI kit.
 - [effect-ui-three](https://github.com/filipfalcon/effect-ui-three) - Experimental Three.js host that renders components as a scene graph, with raycast pointer events, a per-frame loop, WebGL and WebGPU output, and tests that need no GPU.
+- [Folio Kanban](https://github.com/igouss/folio-kanban-tea) - One Kanban app rendered through hosts for the DOM, Zed's GPUI desktop toolkit, and Android Fabric, with fake hosts for tests.
 - [NativeScript Effect UI](https://github.com/nstudio/ns-effect-ui) - Mounts unmodified `Html.component` views and `@effect/ui-kit` components on native iOS and Android views through MasonKit, adds macOS, Windows, and Linux desktop hosts, and provides a typed NativeScript element vocabulary. Published to npm.
 - [Silk UI](https://github.com/silk-lang/SilkUI/tree/main/modules/js/examples/effect-ui-showcase) - GPU-rendered native runtime whose DOM globals run Effect UI's browser host and the UI kit unchanged. The showcase builds a live message inspector by providing its own `MessageLog` layer.
 
@@ -77,12 +80,17 @@ To create an app, follow upstream's [Start a new app](https://github.com/Effect-
 - [Effect UI SDK bindings](https://github.com/boozedog/effect-ui-sdk) - Typed bindings for the web components of Vercel's [UI SDK](https://ui-sdk.dev), generated from its custom-elements manifest, with a live catalog and an optional DaisyUI theme.
 - [effect-ui-dnd](https://github.com/Butch78/effect-ui-dnd) - Early headless drag and drop for sortable lists and multi-column boards, with pointer, touch, and keyboard input, auto-scroll, and screen reader announcements.
 - [effectcn](https://www.effectcn.com/) - 46 copy-in components that wrap `@effect/ui-kit` with Tailwind CSS v4 classes, plus sixteen themes with light and dark modes. There is no package to install: each component page shows the file to copy.
+- [shadcn-effect](https://github.com/rayli09/shadcn-effect) - Port of shadcn/ui to Effect UI and the UI kit, installable from a shadcn registry with `shadcn add`, with class strings checked against upstream.
 - [ui-sdk-effect-ui](https://github.com/corpooo/ui-sdk-effect-ui) - Early headless components built on Vercel's UI SDK core primitives rather than its web components, verified by UI SDK's own browser specs in client-rendered and hydrated modes. Covers Toggle, Button, Separator, and Tabs.
 - [Weft](https://github.com/kndwin/weft) - Themeable copy-in components built on `@effect/ui-kit`, whose style recipes compile to static CSS for the web and also render with OpenTUI and `@effect/ui-native`. Includes a CLI, starter themes, and the Loom component playground.
 
-### Deployment and tooling
+### Integrations and tooling
 
+- [Astro Effect UI](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/astro-effect-ui) - Astro renderer that server-renders Effect UI components or hydrates them as islands on a schedule you choose. Published to npm.
 - [Alchemy `Website.EffectUI`](https://github.com/alchemy-run/alchemy/blob/main/website/src/content/docs/cloudflare/frontend/effect-ui.mdx) - Infrastructure-as-code resource that builds an Effect UI Vite app and deploys it browser-only, prerendered, or server-rendered on Cloudflare Workers, AWS, GCP, Fly, Hetzner, Railway, DigitalOcean, Neon, or Prisma.
+- [effect-ui-agent](https://github.com/MaxFabian25/effect-ui-agent) - Lets in-app assistants and WebMCP browser agents read component state and run allow-listed, Schema-validated actions with confirmation gates, alongside the official DevTools.
+- [OpenComponents Effect UI template](https://github.com/opencomponents/vite-templates/tree/main/packages/create-oc/templates/esm.effect) - Official `create-oc` template for server-rendered Effect UI micro frontends, with snapshot tests.
+- [purescript-effect](https://github.com/fahmiirsyadk/purescript-effect) - PureScript bindings for Effect 4 whose `ui` package binds Effect UI components, element builders, routes, and `Head`.
 - [thecasebook](https://github.com/ryanlanciaux/thecasebook) - Vite component gallery for Effect UI `Case` definitions, with Schema-derived prop controls, Model and message log panels with replay, and a CLI and MCP server that render cases to PNGs for visual regression.
 - [VibeLang Effect UI template](https://github.com/smithersai/vibelang/tree/main/templates/effect-ui) - Starter for writing Effect UI components in VibeLang, a language that compiles to Effect TypeScript, with an async command counter and Story and HtmlScene tests. The [playground](https://vibelang.sh/play) runs Effect UI presets in the browser.
 
@@ -92,15 +100,21 @@ To create an app, follow upstream's [Start a new app](https://github.com/Effect-
 
 - [blank](https://github.com/acoyfellow/blank) - Task board for parallel coding agents backed by a Cloudflare Durable Object. The client shares Schema types with the Worker and turns its WebSocket event log into a reconnecting subscription.
 - [Cheffect](https://github.com/tim-smart/cheffect-eui) - Local-first recipe, meal planning, and grocery app. Its stream queries read from an Effect EventLog in IndexedDB, so local writes and end-to-end encrypted sync show up without refetching.
+- [Claptraps](https://github.com/eersnington/rivet-claptrap) - Background AI agents on Effect Cluster and Rivet Actors, with an Effect UI client that streams each step and lets you steer a run.
 - [elianiva.com](https://github.com/elianiva/elianiva.com) - Personal site prerendered with Effect UI, with a custom islands layer that hydrates each interactive component on its own when it is visible or idle. Uses Panda CSS and an Effect API Worker deployed with Alchemy.
 - [Hazel Chat](https://github.com/MapleTechLabs/hazel/tree/main/apps/web-foldkit) - Production real-time chat client with typed routing and shell composition. The directory name predates its move from Foldkit to Effect UI. Its screens are shared with an iOS app that runs Effect UI in JavaScriptCore on a custom native host.
+- [Munch Manor](https://github.com/Tanner-Scadden/munch-manor) - Pixel-art zombie shooter with seeded replays, server-run four-player co-op, and Cloudflare deployment, tested across hundreds of test files.
+- [Quorum](https://github.com/elianiva/quorum) - Systems design game that mounts a WebGL board inside Effect UI components and turns its events into messages with `Mount.makeStream`, with Play and Scene tests.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher that runs Effect UI in a Swift WKWebView. Live OBS state is one shared stream query, and Play tests run the real WebSocket client against a fake OBS server.
 - [Tango Video Search](https://github.com/rtzll/tango-video-search) - Faceted search over tango performance videos, server-rendered on Cloudflare Workers and hydrated in the browser. The same query services read D1 on the server and fetch from the API in the browser.
 
 ### Reference projects
 
 - [effect-ui-playground](https://github.com/aldotestino/effect-ui-playground) - Defines one counter's model and update in a host-free package, then adds browser, OpenTUI, and React Native views that all report to one DevTools server.
+- [effect-ui-crossfilter](https://github.com/willium/effect-ui-crossfilter) - Crossfilters a million flights with DuckDB-WASM and Vega-Lite, using the query cache to drop or interrupt superseded queries.
 - [effect-ui-ssr-lazy-routes](https://github.com/patroza/effect-ui-ssr-lazy-routes) - SSR and hydration reference with lazy route chunks, a separate RPC client for each page, lazy locale catalogs, and a script that checks what ends up in each bundle.
+- [Optio](https://github.com/mariusom/optio) - Time-study app that moved from Foldkit and LiveStore to Effect UI and an IndexedDB event log. The [migration PR](https://github.com/mariusom/optio/pull/38) shows the full diff.
+- [repo-dive Effect UI dashboard](https://github.com/kachkaev/repo-dive/tree/main/dashboard-effect-ui) - Port of a React dashboard that keeps the same markup, classes, and interactions, with a checklist for carrying React changes over.
 - [Streamsy issue tracker](https://github.com/gingerhendrix/streamsy/tree/main/examples/issue-tracker-demo-effect-ui) - Example for an unreleased adapter that wraps a sync engine as Effect UI query and command services. Optimistic writes settle when the local replica reaches the server's confirmed offset.
 
 ## Guides and testing
@@ -116,13 +130,14 @@ To create an app, follow upstream's [Start a new app](https://github.com/Effect-
 - [Validating forms](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/26_forms.ts) - A sign-up form built with `Validation`, including a cross-field rule, a debounced username check, and server errors. The guide's [Forms section](https://github.com/Effect-TS/ui/blob/main/LLMS.md#forms) explains when each field shows its result.
 - [Who owns the state](https://github.com/Effect-TS/ui/blob/main/LLMS.md#who-owns-the-state) - When to use props, the model, events, or shared state, with a table of which channel carries a value in each direction. The [worked example](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/27_state-ownership.ts) compares a controlled modal, a workflow started by mounting, and a provider.
 
-## Elm and Foldkit background
+## Background
 
 Effect UI takes the Elm Architecture from Elm and its Effect lineage from Foldkit. One difference matters most: Elm and Foldkit 0.x run the whole app as a single program, while Effect UI makes each component its own program whose messages re-render only that component.
 
 - [Commands and Subscriptions](https://github.com/evancz/guide.elm-lang.org/blob/master/book/effects/README.md) - How Elm describes side effects as values that the runtime performs, the idea behind Effect UI's Commands and Subscriptions.
 - [Foldkit](https://github.com/foldkit/foldkit) - Elm Architecture framework for Effect with one Model for the whole app. Effect UI continues it, and the [announcement](https://foldkit.dev/blog/foldkit-joins-effect) says Foldkit 0.x apps will get an upgrade path rather than a rewrite.
 - [Making Impossible States Impossible](https://www.youtube.com/watch?v=IcgmSRJHu_8) - Richard Feldman's elm-conf talk on modeling state with types so invalid combinations can't be represented, which carries over directly to Schema models and tagged messages.
+- [Original `effect/ui` proposal](https://github.com/Effect-TS/effect/pull/10483) - Tim Smart's pull request that first proposed a Layer-composed frontend framework inside the Effect monorepo, before the work moved to its own repository.
 - [Structure](https://github.com/evancz/guide.elm-lang.org/blob/master/book/webapps/structure.md) - Evan Czaplicki's case against splitting Elm apps into components. Read it to understand the trade-off Effect UI makes by doing exactly that.
 - [The Elm Architecture](https://github.com/evancz/guide.elm-lang.org/blob/master/book/architecture/README.md) - The Elm guide's introduction to Model, View, and Update, the pattern every Effect UI component follows.
 
