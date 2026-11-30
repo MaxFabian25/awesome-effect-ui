@@ -76,7 +76,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Claptraps](https://github.com/eersnington/rivet-claptrap) - Client that streams and steers background AI agents.
 - [Effective Analytics Workbench](https://github.com/dsiem/effective-analytics-workbench) - Databricks analytics starter with Genie chat and maps, plus Foldkit migration notes.
 - [elianiva.com](https://github.com/elianiva/elianiva.com) - Personal site whose islands hydrate when visible or idle.
-- [Hazel Chat](https://github.com/MapleTechLabs/hazel/tree/main/apps/web-foldkit) - Real-time chat client whose screens are shared with an iOS app.
+- [Hazel Chat](https://github.com/MapleTechLabs/hazel/tree/main/apps/web) - Real-time chat client whose screens are shared with an iOS app.
 - [invoice](https://github.com/Vicentesan/invoice) - Billing editor with a live PDF preview, sharing its domain with a CLI.
 - [Lasso](https://github.com/execution-associates/lasso) - Self-hosted cockpit for coding-agent terminals, with xterm.js inside Effect UI.
 - [MCP Gateway](https://github.com/zaherg/mcp-gateway) - macOS menu-bar app for sharing MCP servers, ported from React on Electrobun.
@@ -90,7 +90,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 
 ### Rendering hosts
 
-- [Effect AppKit](https://github.com/tanvesh01/effect-appkit) - Renders components as native macOS AppKit controls, with no web view.
+- [Effect SwiftUI](https://github.com/tanvesh01/effect-swiftui) - Renders components as native SwiftUI views on macOS and iOS, with no web view.
 - [effect-ui-emacs](https://github.com/joshkoshbgosh/effect-ui-emacs) - Renders components into Emacs buffers, mode lines, and frames.
 - [effect-ui-three](https://github.com/filipfalcon/effect-ui-three) - Renders components as a Three.js scene graph.
 - [NativeScript Effect UI](https://github.com/nstudio/ns-effect-ui) - Runs Effect UI views and kit components on native iOS, Android, and desktop.
