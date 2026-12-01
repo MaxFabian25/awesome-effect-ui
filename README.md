@@ -11,6 +11,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Guides](#guides)
 - [Examples](#examples)
 - [Apps](#apps)
+- [Migrations](#migrations)
 - [Libraries](#libraries)
 - [Tools](#tools)
 - [Background](#background)
@@ -21,6 +22,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Quick start](https://github.com/Effect-TS/ui#quick-start) - A first component, plus the snapshot install and required TypeScript settings.
 - [Official guide](https://github.com/Effect-TS/ui/blob/main/LLMS.md) - The full written guide, also shipped in the package as `AGENTS.md`.
 - [Component Party](https://github.com/matschik/component-party.dev/tree/main/content) - Effect UI snippets side by side with React and other frameworks.
+- [Effect Discord](https://discord.gg/effect-ts) - Effect's community chat, the place to ask questions.
 
 ## Official packages
 
@@ -32,14 +34,29 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 
 ## Guides
 
+- [Basics](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/10_basics.ts) - A note editor from Schemas and pure functions, saving through a Command.
+- [Canvas](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/25_drawing-on-canvas.ts) - Draw from the model, animate every frame, and map presses to scene points.
+- [Composition](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/20_composition.ts) - Load data with a Query, handle child events, and provide Layers.
 - [Custom elements](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/24_custom-elements.ts) - Use third-party web components with typed props, or publish components as web components.
+- [Document events](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/25_document-events.ts) - Listen for keys on the document or window, and test them.
+- [Files](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/28_files.ts) - Pick and read files in cancellable Commands.
 - [Forms](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/26_forms.ts) - Validation with cross-field rules, debounced async checks, and server errors.
+- [Headless components](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/22_headless-components.ts) - A filterable listbox that owns state, keyboard, and ARIA, but no markup.
+- [Headless composition](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/22_headless-composition.ts) - Build a tag picker on top of the headless listbox.
 - [Hydration](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/45_hydration.ts) - Reattach browser behavior to server-rendered markup.
+- [Markdown](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/47_markdown.ts) - Pages written in Markdown and compiled at build time, with components as islands.
+- [Mounts](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/24_mounts.ts) - Hand an element's DOM node to measuring code or a third-party editor.
+- [Routing](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/30_routing.ts) - Typed routes kept in the model, with per-page titles and meta tags.
 - [Server rendering](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/40_server-rendering.ts) - Serve routed pages next to a JSON API, with serialized state for the client.
+- [Shared state](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/23_shared-state.ts) - Share a component's state with everything below it, like a tooltip provider.
+- [Sharing across hosts](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/62_sharing-across-hosts.ts) - Write logic once with no host import, then finish it for browser and terminal.
 - [State ownership](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/27_state-ownership.ts) - When to use props, the model, events, or shared state.
+- [SVG](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/25_drawing-with-svg.ts) - Icons and charts with typed SVG builders.
 - [Terminal apps](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/60_opentui.ts) - Build and test OpenTUI apps with key shortcuts and controlled inputs.
 - [Testing](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/50_testing.ts) - Stories for updates, Scenes for rendering, and Plays for interactions.
 - [URL state](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/35_url-state.ts) - Keep search, filters, and pagination in the route so links and reloads match.
+- [View functions](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/21_view-functions.ts) - Reusable stateless view helpers that take children.
+- [View transitions](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/32_view-transitions.ts) - Animate updates and page changes with the View Transitions API.
 
 ## Examples
 
@@ -68,7 +85,6 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [effect-ui-playground](https://github.com/aldotestino/effect-ui-playground) - One component's logic shared by web, terminal, and native views.
 - [effect-ui-ssr-lazy-routes](https://github.com/patroza/effect-ui-ssr-lazy-routes) - SSR with per-route chunks, per-page RPC clients, and bundle checks.
 - [Folio Kanban](https://github.com/igouss/folio-kanban-tea) - One Kanban app on DOM, Zed's GPUI, and Android Fabric hosts.
-- [Optio](https://github.com/mariusom/optio) - App migrated from Foldkit and LiveStore, with the full [migration PR](https://github.com/mariusom/optio/pull/38).
 - [Reelshelf Discord Activity](https://github.com/PlusCosmic/reelshelf/tree/main/frontend/src/components/Activity) - Effect UI slice of a live React app, built on Discord's Embedded App SDK.
 - [repo-dive](https://github.com/kachkaev/repo-dive/tree/main/dashboard-effect-ui) - React dashboard port, with a checklist for carrying React changes over.
 - [Streamsy issue tracker](https://github.com/gingerhendrix/streamsy/tree/main/examples/issue-tracker-demo-effect-ui) - Sync engine wrapped as queries and commands, with optimistic writes.
@@ -81,19 +97,33 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [blank](https://github.com/acoyfellow/blank) - Task board for parallel coding agents on a Cloudflare Durable Object.
 - [Cheffect](https://github.com/tim-smart/cheffect-eui) - Local-first recipe and meal planner with encrypted sync.
 - [Claptraps](https://github.com/eersnington/rivet-claptrap) - Client that streams and steers background AI agents.
-- [Effective Analytics Workbench](https://github.com/dsiem/effective-analytics-workbench) - Databricks analytics starter with Genie chat and maps, plus Foldkit migration notes.
+- [Effective Analytics Workbench](https://github.com/dsiem/effective-analytics-workbench) - Databricks analytics starter with Genie chat and maps.
 - [elianiva.com](https://github.com/elianiva/elianiva.com) - Personal site whose islands hydrate when visible or idle.
 - [Hazel Chat](https://github.com/MapleTechLabs/hazel/tree/main/apps/web) - Real-time chat client whose screens are shared with an iOS app.
 - [invoice](https://github.com/Vicentesan/invoice) - Billing editor with a live PDF preview, sharing its domain with a CLI.
 - [Lasso](https://github.com/execution-associates/lasso) - Self-hosted cockpit for coding-agent terminals, with xterm.js inside Effect UI.
-- [LiSCA](https://github.com/keejkrej/lisca) - Microscopy analysis apps for live cells, migrated from SolidJS.
-- [MCP Gateway](https://github.com/zaherg/mcp-gateway) - macOS menu-bar app for sharing MCP servers, ported from React on Electrobun.
+- [LiSCA](https://github.com/keejkrej/lisca) - Microscopy analysis desktop apps for live-cell imaging.
+- [MCP Gateway](https://github.com/zaherg/mcp-gateway) - macOS menu-bar app for sharing MCP servers, built on Electrobun.
 - [Munch Manor](https://github.com/Tanner-Scadden/munch-manor) - Co-op pixel-art zombie shooter with seeded replays.
+- [Optio](https://github.com/mariusom/optio) - Time and motion study app for phones on the shop floor.
 - [Quorum](https://github.com/elianiva/quorum) - Systems design game with a WebGL board inside components.
 - [rat-stack](https://github.com/joelhooks/rat-stack/tree/main/apps/web) - Site migrating from Foldkit page by page, with both running side by side.
 - [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher in a Swift web view, tested against a fake OBS server.
 - [Tango Video Search](https://github.com/rtzll/tango-video-search) - Faceted search, server-rendered on Cloudflare Workers and hydrated.
+
+## Migrations
+
+- [attn](https://github.com/SolenesInc/attn/commit/3b9fda59a) - From Capacitor to native Effect UI on iOS and Android.
+- [Checkfu](https://github.com/checkfu/checkfu/pull/695) - React dashboard moved to Effect UI and UiContext.
+- [Effective Analytics Workbench](https://github.com/dsiem/effective-analytics-workbench/pull/40) - From Foldkit, with a migration guide for its packaged components.
+- [elianiva.com](https://github.com/elianiva/elianiva.com/pull/101) - From Astro and Svelte, with data reads in an Effect Worker.
+- [Hazel Chat](https://github.com/MapleTechLabs/hazel/pull/670) - From Foldkit, with web and iOS sharing one vocabulary.
+- [LiSCA](https://github.com/keejkrej/lisca/pull/218) - From SolidJS and Vercel UI SDK.
+- [MCP Gateway](https://github.com/zaherg/mcp-gateway/commit/bb868a4a2) - From React, after porting one view at a time.
+- [Optio](https://github.com/mariusom/optio/pull/38) - From Foldkit and LiveStore, with storage on EventLog.
+- [rat-stack](https://github.com/joelhooks/rat-stack/pull/370) - From Foldkit page by page, starting with a pilot on one route.
+- [Store](https://github.com/zohaibakber/store/pull/114) - From React in an Electron app.
 
 ## Libraries
 
@@ -129,6 +159,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 
 - [Alchemy](https://github.com/alchemy-run/alchemy/blob/main/website/src/content/docs/cloudflare/frontend/effect-ui.mdx) - Deploy browser-only, prerendered, or SSR apps to Cloudflare, AWS, and more.
 - [Astro Effect UI](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/astro-effect-ui) - Astro renderer for server-rendered components and hydrated islands.
+- [effect-ui-vite](https://github.com/ronanyeah/effect-ui-vite) - Vite starter with strictest TypeScript and lint bans on type escape hatches.
 - [NativeScript compiler](https://github.com/nstudio/nativescript-compiler/tree/main/packages/effect-ui) - Compiles NativeScript Effect UI apps to Swift and Kotlin, with no JavaScript runtime.
 - [OpenComponents template](https://github.com/opencomponents/vite-templates/tree/main/packages/create-oc/templates/esm.effect) - `create-oc` template for server-rendered micro frontends.
 - [oxlint-effect](https://github.com/opsydyn/oxlint-effect) - Oxlint rules that keep I/O and runtime escapes out of update and view code.
