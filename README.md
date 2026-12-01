@@ -50,9 +50,14 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Counter](https://github.com/Effect-TS/ui/tree/main/examples/counter) - The quick start with kit buttons, a Story test, and DevTools cases.
 - [Counters](https://github.com/Effect-TS/ui/tree/main/examples/counters) - A parent rendering keyed child components that keep their own state.
 - [Domains](https://github.com/Effect-TS/ui/tree/main/examples/domains) - Server rendering and hydration, with one `HttpApi` shared by client and server.
+- [File preview](https://github.com/Effect-TS/ui/tree/main/examples/file-preview) - Read a chosen file in a cancellable command, covered by a Play test.
 - [Interrupting commands](https://github.com/Effect-TS/ui/tree/main/examples/interrupting-commands) - Cancel concurrent uploads one at a time or all at once.
+- [Launch page](https://github.com/Effect-TS/ui/tree/main/examples/launch) - Source of ui.effect.website, with live demos and the DevTools overlay.
 - [Native](https://github.com/Effect-TS/ui/tree/main/examples/native) - Expo app with native routing, deep links, and list animations.
+- [Native macOS](https://github.com/Effect-TS/ui/tree/main/examples/native-macos) - The native screens as a macOS app on react-native-macos.
 - [Routing](https://github.com/Effect-TS/ui/tree/main/examples/routing) - Typed routes with Schema params, a lazy page, and a query.
+- [Routing TUI](https://github.com/Effect-TS/ui/tree/main/examples/routing-tui) - Terminal issue tracker navigating with the router's screen stack.
+- [Snake](https://github.com/Effect-TS/ui/tree/main/examples/snake) - Browser game with Story, Scene, and Play tests.
 - [Snake TUI](https://github.com/Effect-TS/ui/tree/main/examples/snake-tui) - Terminal port of the web game that reuses its domain logic.
 - [Virtual list](https://github.com/Effect-TS/ui/tree/main/examples/virtual-list) - Virtualized chat, table, and grid demos.
 - [Web components](https://github.com/Effect-TS/ui/tree/main/examples/web-components) - Shoelace and other custom elements with Schema-typed properties and events.
@@ -71,6 +76,8 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 
 ## Apps
 
+- [attn](https://github.com/SolenesInc/attn/tree/main/mobile/app) - Phone app for an agent-session hub, on native Effect UI with encrypted push.
+- [Bafle](https://github.com/5h1rU/bafle/tree/main/packages/web) - Audius music player whose pages swap only once data and art are ready.
 - [blank](https://github.com/acoyfellow/blank) - Task board for parallel coding agents on a Cloudflare Durable Object.
 - [Cheffect](https://github.com/tim-smart/cheffect-eui) - Local-first recipe and meal planner with encrypted sync.
 - [Claptraps](https://github.com/eersnington/rivet-claptrap) - Client that streams and steers background AI agents.
@@ -79,10 +86,12 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Hazel Chat](https://github.com/MapleTechLabs/hazel/tree/main/apps/web) - Real-time chat client whose screens are shared with an iOS app.
 - [invoice](https://github.com/Vicentesan/invoice) - Billing editor with a live PDF preview, sharing its domain with a CLI.
 - [Lasso](https://github.com/execution-associates/lasso) - Self-hosted cockpit for coding-agent terminals, with xterm.js inside Effect UI.
+- [LiSCA](https://github.com/keejkrej/lisca) - Microscopy analysis apps for live cells, migrated from SolidJS.
 - [MCP Gateway](https://github.com/zaherg/mcp-gateway) - macOS menu-bar app for sharing MCP servers, ported from React on Electrobun.
 - [Munch Manor](https://github.com/Tanner-Scadden/munch-manor) - Co-op pixel-art zombie shooter with seeded replays.
 - [Quorum](https://github.com/elianiva/quorum) - Systems design game with a WebGL board inside components.
 - [rat-stack](https://github.com/joelhooks/rat-stack/tree/main/apps/web) - Site migrating from Foldkit page by page, with both running side by side.
+- [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher in a Swift web view, tested against a fake OBS server.
 - [Tango Video Search](https://github.com/rtzll/tango-video-search) - Faceted search, server-rendered on Cloudflare Workers and hydrated.
 
@@ -94,6 +103,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [effect-ui-emacs](https://github.com/joshkoshbgosh/effect-ui-emacs) - Renders components into Emacs buffers, mode lines, and frames.
 - [effect-ui-three](https://github.com/filipfalcon/effect-ui-three) - Renders components as a Three.js scene graph.
 - [NativeScript Effect UI](https://github.com/nstudio/ns-effect-ui) - Runs Effect UI views and kit components on native iOS, Android, and desktop.
+- [PocketJS host](https://github.com/pocket-nexus/ax333/tree/main/adapters/effect-ui) - Draws components as native pixels through PocketJS, tested on a real Sony PSP.
 - [Silk UI](https://github.com/silk-lang/SilkUI/tree/main/modules/js/examples/effect-ui-showcase) - GPU-rendered native runtime that runs the browser host unchanged.
 
 ### Components
@@ -112,6 +122,8 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Animus](https://github.com/codecaaron/animus/tree/main/packages/effect-ui) - Typed style builder that extracts static CSS at build time.
 - [Effect UI Route Tree](https://github.com/cill-i-am/effect-ui-route-tree) - Nested routes with scoped guards, shared loaders, and cleanup.
 - [effect-ui-agent](https://github.com/MaxFabian25/effect-ui-agent) - Lets AI agents read state and run allow-listed, Schema-validated actions.
+- [effect-ui-tsx](https://github.com/priemskiyyy/effect-ui-tsx) - Write components as a model, a controller, and a plain TSX view.
+- [Pleat](https://github.com/Manzanita-Research/pleat) - Algebraic typed styles compiled to atomic CSS, piped onto `Html` builders.
 
 ## Tools
 
@@ -119,6 +131,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Astro Effect UI](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/astro-effect-ui) - Astro renderer for server-rendered components and hydrated islands.
 - [NativeScript compiler](https://github.com/nstudio/nativescript-compiler/tree/main/packages/effect-ui) - Compiles NativeScript Effect UI apps to Swift and Kotlin, with no JavaScript runtime.
 - [OpenComponents template](https://github.com/opencomponents/vite-templates/tree/main/packages/create-oc/templates/esm.effect) - `create-oc` template for server-rendered micro frontends.
+- [oxlint-effect](https://github.com/opsydyn/oxlint-effect) - Oxlint rules that keep I/O and runtime escapes out of update and view code.
 - [Plover](https://github.com/masseater/masseater.dev/tree/main/libs/plover) - Cloudflare Workers framework with server-only modules called over Effect RPC.
 - [purescript-effect](https://github.com/fahmiirsyadk/purescript-effect) - PureScript bindings for Effect, including Effect UI.
 - [thecasebook](https://github.com/ryanlanciaux/thecasebook) - Component gallery with prop controls, replay, and screenshot diffs.
@@ -128,7 +141,9 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 
 - [Commands and Subscriptions](https://github.com/evancz/guide.elm-lang.org/blob/master/book/effects/README.md) - Elm's side effects as values, the model for Effect UI's.
 - [Effect Office Hours 56](https://www.youtube.com/watch?v=EbrjgWnOfX4) - Devin Jameson walks through Effect UI's design the day before launch.
+- [Elm Architecture Tutorial (2016)](https://github.com/evancz/elm-architecture-tutorial/tree/dc1f52b156) - Elm's original nested components, the approach Effect UI revives.
 - [Foldkit](https://github.com/foldkit/foldkit) - Whole-app Elm Architecture for Effect, which Effect UI succeeds. See the [announcement](https://foldkit.dev/blog/foldkit-joins-effect).
+- [js-framework-benchmark results](https://github.com/Effect-TS/ui/blob/main/packages/ui/benchmark/js-framework-benchmark/README.md) - Effect UI against Foldkit, React, Vue, Svelte, and Solid, with methodology.
 - [Making Impossible States Impossible](https://www.youtube.com/watch?v=IcgmSRJHu_8) - Richard Feldman on modeling state so invalid states can't exist.
 - [Original proposal](https://github.com/Effect-TS/effect/pull/10483) - Tim Smart's first `effect/ui` pull request.
 - [Structure](https://github.com/evancz/guide.elm-lang.org/blob/master/book/webapps/structure.md) - Elm's case against components, the trade-off Effect UI makes the other way.
