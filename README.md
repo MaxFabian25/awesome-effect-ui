@@ -153,6 +153,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [arcadekit Effect UI](https://github.com/lucasthevenet/arcadekit/tree/main/packages/effect-ui) - Plays arcadekit browser games on a canvas, wired in as Subscriptions and Commands.
 - [Effect UI Route Tree](https://github.com/cill-i-am/effect-ui-route-tree) - Nested routes with scoped guards, shared loaders, and cleanup.
 - [effect-ui-agent](https://github.com/MaxFabian25/effect-ui-agent) - Lets AI agents read state and run allow-listed, Schema-validated actions.
+- [effect-ui-openui](https://github.com/knownasilya/effect-ui-openui) - OpenUI Lang bindings that render streamed, model-generated UI.
 - [effect-ui-tsx](https://github.com/priemskiyyy/effect-ui-tsx) - Write components as a model, a controller, and a plain TSX view.
 - [Pleat](https://github.com/Manzanita-Research/pleat) - Algebraic typed styles compiled to atomic CSS, piped onto `Html` builders.
 
