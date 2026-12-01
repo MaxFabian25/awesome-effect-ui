@@ -16,10 +16,21 @@ queries=(
 listed=$(grep -oE 'github\.com/[^/)]+/[^/)#]+' ../../README.md | cut -d/ -f2,3 | tr 'A-Z' 'a-z' | sort -u)
 skip=$(printf '%s\n%s\n' "$listed" "$(tr 'A-Z' 'a-z' < reviewed.txt)" | sort -u)
 
-found=$(for q in "${queries[@]}"; do
-  gh search code "$q" --limit 100 --json repository --jq '.[].repository.nameWithOwner' || true
-  sleep 7 # code search allows 10 requests a minute
-done | tr 'A-Z' 'a-z' | sort -u | grep -v '^effect-ts/' || true)
+search() {
+  for attempt in 1 2 3 4 5; do
+    gh search code "$1" --limit 100 --json repository --jq '.[].repository.nameWithOwner' && return
+    sleep $((attempt * 20)) # code search is throttled hard in Actions
+  done
+  echo "Code search kept failing for: $1" >&2
+  exit 1
+}
+
+raw=$(mktemp)
+for q in "${queries[@]}"; do
+  search "$q" >> "$raw"
+  sleep 10
+done
+found=$(tr 'A-Z' 'a-z' < "$raw" | sort -u | grep -v '^effect-ts/' || true)
 
 new=$(comm -23 <(echo "$found") <(echo "$skip") | sed '/^$/d')
 
