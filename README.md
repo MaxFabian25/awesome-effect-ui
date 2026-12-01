@@ -22,6 +22,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Quick start](https://github.com/Effect-TS/ui#quick-start) - A first component, plus the snapshot install and required TypeScript settings.
 - [Official guide](https://github.com/Effect-TS/ui/blob/main/LLMS.md) - The full written guide, also shipped in the package as `AGENTS.md`.
 - [Component Party](https://github.com/matschik/component-party.dev/tree/main/content) - Effect UI snippets side by side with React and other frameworks.
+- [js-framework-benchmark results](https://github.com/Effect-TS/ui/blob/main/packages/ui/benchmark/js-framework-benchmark/README.md) - Effect UI against Foldkit, React, Vue, Svelte, and Solid, with methodology.
 - [Effect Discord](https://discord.gg/effect-ts) - Effect's community chat, the place to ask questions.
 
 ## Official packages
@@ -172,21 +173,22 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 
 ## Background
 
+### Elm
+
 - [Commands and Subscriptions](https://github.com/evancz/guide.elm-lang.org/blob/master/book/effects/README.md) - Elm's side effects as values, the model for Effect UI's.
 - [Elm Architecture Tutorial (2016)](https://github.com/evancz/elm-architecture-tutorial/tree/dc1f52b156) - Elm's original nested components, the approach Effect UI revives.
-- [Foldkit](https://github.com/foldkit/foldkit) - Whole-app Elm Architecture for Effect, which Effect UI succeeds. See the [announcement](https://foldkit.dev/blog/foldkit-joins-effect).
-- [js-framework-benchmark results](https://github.com/Effect-TS/ui/blob/main/packages/ui/benchmark/js-framework-benchmark/README.md) - Effect UI against Foldkit, React, Vue, Svelte, and Solid, with methodology.
 - [Making Impossible States Impossible](https://www.youtube.com/watch?v=IcgmSRJHu_8) - Richard Feldman on modeling state so invalid states can't exist.
 - [Structure](https://github.com/evancz/guide.elm-lang.org/blob/master/book/webapps/structure.md) - Elm's case against components, the trade-off Effect UI makes the other way.
 - [The Elm Architecture](https://github.com/evancz/guide.elm-lang.org/blob/master/book/architecture/README.md) - Model, view, and update, from the Elm guide.
 
 ### History
 
-- [Effect Office Hours 29 (May 2026)](https://www.youtube.com/watch?v=-RmRdE3gID0) - Devin Jameson unveils Foldkit, covering its core concepts, SSR, Scene testing, and the DevTools MCP.
-- [Cause & Effect 9 (July 2026)](https://www.youtube.com/watch?v=MyKLh5CMpeY) - Devin Jameson contrasts Foldkit with React, explains its schema-first state, and builds a pixel art app live.
+- [Foldkit](https://github.com/foldkit/foldkit) - Effect UI's whole-app predecessor. See the [announcement](https://foldkit.dev/blog/foldkit-joins-effect).
+- [Effect Office Hours 29 (May 2026)](https://www.youtube.com/watch?v=-RmRdE3gID0) - Devin Jameson unveils Foldkit, with SSR, Scene tests, and the DevTools MCP.
+- [Cause & Effect 9 (July 2026)](https://www.youtube.com/watch?v=MyKLh5CMpeY) - Foldkit versus React, schema-first state, and a live pixel-art build.
 - [Original proposal (November 2026)](https://github.com/Effect-TS/effect/pull/10483) - Tim Smart's first `effect/ui` pull request.
 - [Big Plans (November 2026)](https://www.youtube.com/watch?v=9E4M8I-4yHs) - Foldkit joins Effect, and Effect UI emerges from it.
-- [Effect Miami #3 (November 2026)](https://www.youtube.com/watch?v=BA1lV8JgUqM) - Devin Jameson shares his vision of one Effect approach to frontend, for agents and humans alike.
+- [Effect Miami #3 (November 2026)](https://www.youtube.com/watch?v=BA1lV8JgUqM) - Devin Jameson on one Effect approach to frontend, for agents and humans.
 - [Effect Office Hours 56 (November 2026)](https://www.youtube.com/watch?v=EbrjgWnOfX4) - Devin Jameson walks through Effect UI's design the day before launch.
 
 ## Contributing
