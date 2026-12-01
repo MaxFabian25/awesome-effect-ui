@@ -104,6 +104,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Fridgedoor Carousel](https://github.com/jer-k/fridgedoor/tree/main/packages/carousel) - Headless swipeable pager, carousel, and lightbox.
 - [shadcn-effect](https://github.com/rayli09/shadcn-effect) - Port of shadcn/ui, installable through the shadcn CLI.
 - [ui-sdk-effect-ui](https://github.com/corpooo/ui-sdk-effect-ui) - Headless components on Vercel UI SDK's core primitives.
+- [UiContext](https://github.com/checkfu/uicontext) - UI kit built on Effect UI and StyleX.
 - [Weft](https://github.com/kndwin/weft) - Themeable copy-in components for web, terminal, and native.
 
 ### Other
