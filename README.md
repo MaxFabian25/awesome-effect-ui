@@ -11,7 +11,6 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Guides](#guides)
 - [Examples](#examples)
 - [Apps](#apps)
-- [Migrations](#migrations)
 - [Libraries](#libraries)
 - [Tools](#tools)
 - [Background](#background)
@@ -112,19 +111,6 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher in a Swift web view, tested against a fake OBS server.
 - [Tango Video Search](https://github.com/rtzll/tango-video-search) - Faceted search, server-rendered on Cloudflare Workers and hydrated.
-
-## Migrations
-
-- [attn](https://github.com/SolenesInc/attn/commit/3b9fda59a) - From Capacitor to native Effect UI on iOS and Android.
-- [Checkfu](https://github.com/checkfu/checkfu/pull/695) - React dashboard moved to Effect UI and UiContext.
-- [Effective Analytics Workbench](https://github.com/dsiem/effective-analytics-workbench/pull/40) - From Foldkit, with a migration guide for its packaged components.
-- [elianiva.com](https://github.com/elianiva/elianiva.com/pull/101) - From Astro and Svelte, with data reads in an Effect Worker.
-- [Hazel Chat](https://github.com/MapleTechLabs/hazel/pull/670) - From Foldkit, with web and iOS sharing one vocabulary.
-- [LiSCA](https://github.com/keejkrej/lisca/pull/218) - From SolidJS and Vercel UI SDK.
-- [MCP Gateway](https://github.com/zaherg/mcp-gateway/commit/bb868a4a2) - From React, after porting one view at a time.
-- [Optio](https://github.com/mariusom/optio/pull/38) - From Foldkit and LiveStore, with storage on EventLog.
-- [rat-stack](https://github.com/joelhooks/rat-stack/pull/370) - From Foldkit page by page, starting with a pilot on one route.
-- [Store](https://github.com/zohaibakber/store/pull/114) - From React in an Electron app.
 
 ## Libraries
 
