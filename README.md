@@ -119,7 +119,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 
 - [Effect UI SDK bindings](https://github.com/boozedog/effect-ui-sdk) - Typed bindings for Vercel UI SDK's web components.
 - [effect-ui-dnd](https://github.com/Butch78/effect-ui-dnd) - Headless drag and drop with keyboard and screen reader support.
-- [effectcn](https://www.effectcn.com/) - Copy-in Tailwind components built on the Effect UI kit.
+- [effectcn](https://github.com/MadsNyl/effectcn) - Copy-in Tailwind components built on the Effect UI kit.
 - [Fridgedoor Carousel](https://github.com/jer-k/fridgedoor/tree/main/packages/carousel) - Headless swipeable pager, carousel, and lightbox.
 - [shadcn-effect](https://github.com/rayli09/shadcn-effect) - Port of shadcn/ui, installable through the shadcn CLI.
 - [UiContext](https://github.com/checkfu/uicontext) - UI kit built on Effect UI and StyleX.
