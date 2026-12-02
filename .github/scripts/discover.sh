@@ -5,11 +5,11 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 queries=(
+  '"from \"effect/ui\""'
+  '"from \"effect/ui/html\""'
+  '"@effect/ui-native" filename:package.json'
+  '"@effect/ui-opentui" filename:package.json'
   '"pkg.pr.new/Effect-TS/ui/@effect/ui" filename:package.json'
-  '"pkg.pr.new/Effect-TS/ui/@effect/ui-kit" filename:package.json'
-  '"pkg.pr.new/Effect-TS/ui/@effect/ui-native" filename:package.json'
-  '"pkg.pr.new/Effect-TS/ui/@effect/ui-opentui" filename:package.json'
-  '"pkg.pr.new/Effect-TS/ui/@effect/ui" filename:pnpm-workspace.yaml'
   '"from \"@effect/ui/html\""'
 )
 

@@ -1,8 +1,8 @@
 # Awesome Effect UI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of resources for [Effect UI](https://github.com/Effect-TS/ui), the [Effect](https://effect.website/) frontend library. Each component is its own Elm Architecture program, and one core renders to the DOM, server, terminal, and native.
+A curated list of resources for Effect UI, the [Effect](https://effect.website/) frontend library. Each component is its own Elm Architecture program, and one core renders to the DOM, server, terminal, and native.
 
-Effect UI is in public preview: packages install from [pkg.pr.new snapshots](https://pkg.pr.new/~/Effect-TS/ui), not npm.
+Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui), its preview repo, is archived.
 
 ## Contents
 
@@ -17,46 +17,36 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 
 ## Start here
 
-- [Introducing Effect UI](https://ui.effect.website/) - Launch page with live demos and the DevTools overlay.
-- [Quick start](https://github.com/Effect-TS/ui#quick-start) - A first component, plus the snapshot install and required TypeScript settings.
-- [Official guide](https://github.com/Effect-TS/ui/blob/main/LLMS.md) - The full written guide, also shipped in the package as `AGENTS.md`.
+- [Introducing Effect UI](https://effect.website/blog/effect-ui) - The official announcement: why it exists and what a component looks like.
+- [Live demos](https://ui.effect.website/) - The launch page, with interactive demos and the DevTools overlay.
+- [Official guide](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/index.md) - Overview of `effect/ui` and a map of its topic guides.
 - [Component Party](https://github.com/matschik/component-party.dev/tree/main/content) - Effect UI snippets side by side with React and other frameworks.
 - [js-framework-benchmark results](https://github.com/Effect-TS/ui/blob/main/packages/ui/benchmark/js-framework-benchmark/README.md) - Effect UI against Foldkit, React, Vue, Svelte, and Solid, with methodology.
 - [Effect Discord](https://discord.gg/effect-ts) - Effect's community chat, the place to ask questions.
 
 ## Official packages
 
-- [`@effect/ui`](https://github.com/Effect-TS/ui/tree/main/packages/ui) - Core runtime with DOM rendering, routing, queries, SSR, hydration, and test harnesses.
-- [`@effect/ui-devtools`](https://github.com/Effect-TS/ui/tree/main/packages/ui-devtools) - Message timeline, time travel, and an MCP server for coding agents.
-- [`@effect/ui-kit`](https://github.com/Effect-TS/ui/tree/main/packages/ui-kit) - Unstyled components that handle behavior, focus, and ARIA.
-- [`@effect/ui-native`](https://github.com/Effect-TS/ui/tree/main/packages/ui-native) - Native views through React Native's Fabric, without React.
-- [`@effect/ui-opentui`](https://github.com/Effect-TS/ui/tree/main/packages/ui-opentui) - Terminal host and element vocabulary for OpenTUI.
+- [`effect/ui`](https://github.com/Effect-TS/effect/tree/main/packages/effect/src/ui) - Core runtime with components, Commands, queries, routing, and test harnesses.
+- [`effect/ui/html`](https://github.com/Effect-TS/effect/tree/main/packages/effect/src/ui/html) - Browser host, HTML elements, server rendering, and hydration.
+- [`effect/ui/kit`](https://github.com/Effect-TS/effect/tree/main/packages/effect/src/ui/kit) - Unstyled components that handle behavior, focus, and ARIA.
+- [`@effect/ui-devtools`](https://github.com/Effect-TS/effect/tree/main/packages/ui/devtools) - Message timeline, time travel, and an MCP server for coding agents.
+- [`@effect/ui-native`](https://github.com/Effect-TS/effect/tree/main/packages/ui/native) - Native views through React Native's Fabric, without React.
+- [`@effect/ui-opentui`](https://github.com/Effect-TS/effect/tree/main/packages/ui/opentui) - Terminal host and element vocabulary for OpenTUI.
 
 ## Guides
 
-- [Basics](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/10_basics.ts) - A note editor from Schemas and pure functions, saving through a Command.
-- [Canvas](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/25_drawing-on-canvas.ts) - Draw from the model, animate every frame, and map presses to scene points.
-- [Composition](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/20_composition.ts) - Load data with a Query, handle child events, and provide Layers.
-- [Custom elements](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/24_custom-elements.ts) - Use third-party web components with typed props, or publish components as web components.
-- [Document events](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/25_document-events.ts) - Listen for keys on the document or window, and test them.
-- [Files](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/28_files.ts) - Pick and read files in cancellable Commands.
-- [Forms](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/26_forms.ts) - Validation with cross-field rules, debounced async checks, and server errors.
-- [Headless components](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/22_headless-components.ts) - A filterable listbox that owns state, keyboard, and ARIA, but no markup.
-- [Headless composition](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/22_headless-composition.ts) - Build a tag picker on top of the headless listbox.
-- [Hydration](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/45_hydration.ts) - Reattach browser behavior to server-rendered markup.
-- [Markdown](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/47_markdown.ts) - Pages written in Markdown and compiled at build time, with components as islands.
-- [Mounts](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/24_mounts.ts) - Hand an element's DOM node to measuring code or a third-party editor.
-- [Routing](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/30_routing.ts) - Typed routes kept in the model, with per-page titles and meta tags.
-- [Server rendering](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/40_server-rendering.ts) - Serve routed pages next to a JSON API, with serialized state for the client.
-- [Shared state](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/23_shared-state.ts) - Share a component's state with everything below it, like a tooltip provider.
-- [Sharing across hosts](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/62_sharing-across-hosts.ts) - Write logic once with no host import, then finish it for browser and terminal.
-- [State ownership](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/27_state-ownership.ts) - When to use props, the model, events, or shared state.
-- [SVG](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/25_drawing-with-svg.ts) - Icons and charts with typed SVG builders.
-- [Terminal apps](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/60_opentui.ts) - Build and test OpenTUI apps with key shortcuts and controlled inputs.
-- [Testing](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/50_testing.ts) - Stories for updates, Scenes for rendering, and Plays for interactions.
-- [URL state](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/35_url-state.ts) - Keep search, filters, and pagination in the route so links and reloads match.
-- [View functions](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/21_view-functions.ts) - Reusable stateless view helpers that take children.
-- [View transitions](https://github.com/Effect-TS/ui/blob/main/ai-docs/src/10_ui/32_view-transitions.ts) - Animate updates and page changes with the View Transitions API.
+- [Basics](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/01_basics/LLMS.md) - Imports and setup, component shape, naming, Model updates, and Commands.
+- [Composition](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/02_composition/LLMS.md) - Children and their events, Layers, slots, code splitting, and project structure.
+- [Headless components](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/03_headless/LLMS.md) - Components that own behavior and ARIA but no markup, and how to draw them.
+- [Data](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/04_data/LLMS.md) - Queries, stream queries, list-to-detail previews, and optimistic writes.
+- [State](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/05_state/LLMS.md) - Props or the Model, shared state, Atoms, and what Back and forward restore.
+- [Forms and files](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/06_forms/LLMS.md) - Validation, server checks, secret fields, and reading and downloading files.
+- [Browser APIs](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/07_browser/LLMS.md) - Mounts for third-party widgets, page-wide keys, canvas, SVG, and web components.
+- [Routing](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/08_routing/LLMS.md) - Typed routes, the document head, URL search state, and view transitions.
+- [Server rendering](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/09_server/LLMS.md) - Hydration, and Markdown pages with component islands.
+- [Testing](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/10_testing/LLMS.md) - Stories for `update`, Scenes for the view, Plays for the mounted tree, and whole-app tests.
+- [Kit](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/11_kit/LLMS.md) - Dialogs, selects, fields, and toasts from the unstyled kit, and how to style them.
+- [Other hosts](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/12_hosts/LLMS.md) - Terminal, native, and devtools, plus sharing one component's logic across hosts.
 
 ## Examples
 
@@ -70,8 +60,8 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [File preview](https://github.com/Effect-TS/ui/tree/main/examples/file-preview) - Read a chosen file in a cancellable command, covered by a Play test.
 - [Interrupting commands](https://github.com/Effect-TS/ui/tree/main/examples/interrupting-commands) - Cancel concurrent uploads one at a time or all at once.
 - [Launch page](https://github.com/Effect-TS/ui/tree/main/examples/launch) - Source of ui.effect.website, with live demos and the DevTools overlay.
-- [Native](https://github.com/Effect-TS/ui/tree/main/examples/native) - Expo app with native routing, deep links, and list animations.
-- [Native macOS](https://github.com/Effect-TS/ui/tree/main/examples/native-macos) - The native screens as a macOS app on react-native-macos.
+- [Native](https://github.com/Effect-TS/effect/tree/main/examples/ui/native) - Expo app with native routing, deep links, and list animations.
+- [Native macOS](https://github.com/Effect-TS/effect/tree/main/examples/ui/native-macos) - The native screens as a macOS app on react-native-macos.
 - [Routing](https://github.com/Effect-TS/ui/tree/main/examples/routing) - Typed routes with Schema params, a lazy page, and a query.
 - [Routing TUI](https://github.com/Effect-TS/ui/tree/main/examples/routing-tui) - Terminal issue tracker navigating with the router's screen stack.
 - [Snake](https://github.com/Effect-TS/ui/tree/main/examples/snake) - Browser game with Story, Scene, and Play tests.
@@ -109,6 +99,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 - [Quorum](https://github.com/elianiva/quorum) - Systems design game with a WebGL board inside components.
 - [rat-stack](https://github.com/joelhooks/rat-stack/tree/main/apps/web) - Site migrating from Foldkit page by page, with both running side by side.
 - [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
+- [Samebase](https://github.com/samebase/samebase/tree/main/packages/alchemy-dashboard) - Dashboard of Alchemy deployments, with commits, checks, and pull request previews.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher in a Swift web view, tested against a fake OBS server.
 - [Tango Video Search](https://github.com/rtzll/tango-video-search) - Faceted search, server-rendered on Cloudflare Workers and hydrated.
 
@@ -128,10 +119,9 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 
 - [Effect UI SDK bindings](https://github.com/boozedog/effect-ui-sdk) - Typed bindings for Vercel UI SDK's web components.
 - [effect-ui-dnd](https://github.com/Butch78/effect-ui-dnd) - Headless drag and drop with keyboard and screen reader support.
-- [effectcn](https://www.effectcn.com/) - Copy-in Tailwind components built on `@effect/ui-kit`.
+- [effectcn](https://www.effectcn.com/) - Copy-in Tailwind components built on the Effect UI kit.
 - [Fridgedoor Carousel](https://github.com/jer-k/fridgedoor/tree/main/packages/carousel) - Headless swipeable pager, carousel, and lightbox.
 - [shadcn-effect](https://github.com/rayli09/shadcn-effect) - Port of shadcn/ui, installable through the shadcn CLI.
-- [ui-sdk-effect-ui](https://github.com/corpooo/ui-sdk-effect-ui) - Headless components on Vercel UI SDK's core primitives.
 - [UiContext](https://github.com/checkfu/uicontext) - UI kit built on Effect UI and StyleX.
 - [Weft](https://github.com/kndwin/weft) - Themeable copy-in components for web, terminal, and native.
 
@@ -139,6 +129,7 @@ Effect UI is in public preview: packages install from [pkg.pr.new snapshots](htt
 
 - [Animus](https://github.com/codecaaron/animus/tree/main/packages/effect-ui) - Typed style builder that extracts static CSS at build time.
 - [arcadekit Effect UI](https://github.com/lucasthevenet/arcadekit/tree/main/packages/effect-ui) - Plays arcadekit browser games on a canvas, wired in as Subscriptions and Commands.
+- [foldkit-viz](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/foldkit-viz) - Charting primitives with Effect UI renderers, no D3 required.
 - [Effect UI Route Tree](https://github.com/cill-i-am/effect-ui-route-tree) - Nested routes with scoped guards, shared loaders, and cleanup.
 - [effect-ui-agent](https://github.com/MaxFabian25/effect-ui-agent) - Lets AI agents read state and run allow-listed, Schema-validated actions.
 - [effect-ui-openui](https://github.com/knownasilya/effect-ui-openui) - OpenUI Lang bindings that render streamed, model-generated UI.
