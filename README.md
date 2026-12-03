@@ -132,6 +132,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [foldkit-viz](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/foldkit-viz) - Charting primitives with Effect UI renderers, no D3 required.
 - [Effect UI Route Tree](https://github.com/cill-i-am/effect-ui-route-tree) - Nested routes with scoped guards, shared loaders, and cleanup.
 - [effect-ui-agent](https://github.com/MaxFabian25/effect-ui-agent) - Lets AI agents read state and run allow-listed, Schema-validated actions.
+- [effect-ui-extra](https://github.com/MaxFabian25/effect-ui-extra) - WAI-ARIA pattern and RTL checks, an OKLCH theme and contrast engine, and widgets for the Effect UI kit.
 - [effect-ui-openui](https://github.com/knownasilya/effect-ui-openui) - OpenUI Lang bindings that render streamed, model-generated UI.
 - [effect-ui-tsx](https://github.com/priemskiyyy/effect-ui-tsx) - Write components as a model, a controller, and a plain TSX view.
 - [Pleat](https://github.com/Manzanita-Research/pleat) - Algebraic typed styles compiled to atomic CSS, piped onto `Html` builders.
